@@ -21,3 +21,7 @@ Before material discovery, development, audit, correction or promotion inspect a
 - https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-guides/unit-tests.html
 - https://scikit-learn.org/stable/common_pitfalls
 - https://www.nist.gov/itl/ai-risk-management-framework
+
+## Qualification example and evidence boundary (NOT_RUN)
+
+Trace the documented Normal/Demo modes, edge FSM, MQTT event identity, backend persistence and organization scope to actual owners before changing anything. Candidate fixture: synthetic replay with one annotated fall event and ordinary activity, followed by duplicate delivery, delayed message and reconnection. A duplicate logical event must not generate a duplicate alert under the documented contract; a demo event must remain distinguishable from operational evidence; tenant B cannot see A's event. Inspect independently observed DB/API/history and notification disposition, not a green dashboard only. Negative control: apparent success without persisted event; benign control: valid duplicate transport delivery. Compare replay with native lab measurements, and detector variants with participant/session-separated data, false alarms, missed events and timing denominators. No clinical or hardware claim from software tests. Preserve historical academic baseline and TCC successor ownership. Compare characterization plus contract tests with a rewrite; choose only justified changes. [NASA verification and validation](https://www.nasa.gov/reference/5-0-product-realization/).
